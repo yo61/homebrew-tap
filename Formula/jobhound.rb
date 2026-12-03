@@ -3,8 +3,8 @@ class Jobhound < Formula
 
   desc "Action-based CLI for tracking a job hunt"
   homepage "https://github.com/yo61/jobhound"
-  url "https://files.pythonhosted.org/packages/d2/08/db7740ee699a28a5f77c3f21dadf385d0d31a3885c5e12bbc0b1a1ed4f1b/jobhound-0.18.14.tar.gz"
-  sha256 "f3dd354a21f3574bc4eaa156dd09ae50a252aaaecebba618bb8c3eae088f423d"
+  url "https://files.pythonhosted.org/packages/ff/fa/7e1caa5aad7b8d95511ddcb6e0a952e952d4ab6a9e07eca4645a9a585763/jobhound-0.18.15.tar.gz"
+  sha256 "bb17d5bbd7a13e29e2c76cd4daa08b081d7f71d8a7daffaea11642f3b627c8a1"
   license "Apache-2.0"
 
   bottle do
@@ -56,8 +56,8 @@ class Jobhound < Formula
   end
 
   resource "cyclopts" do
-    url "https://files.pythonhosted.org/packages/49/5d/cee0096dd8c5ad13ce516599c4823637d0107643666a03ddc43a9580391f/cyclopts-5.5.2.tar.gz"
-    sha256 "c0339b7ddd7b1c886f13bb8b68a6a65aa7144d3027f1d0e290be514b8fe1589b"
+    url "https://files.pythonhosted.org/packages/ca/08/3cac2b682eb7cf561fe886d8322b3b65025193ed8753877ad3d9616aca45/cyclopts-5.5.3.tar.gz"
+    sha256 "784ddcc8847f69f96e6ff1b4222c8939ba8f47cea516b8eafb8f56c4a4fa5900"
   end
 
   resource "docstring-parser" do
@@ -136,8 +136,8 @@ class Jobhound < Formula
   end
 
   resource "opentelemetry-api" do
-    url "https://files.pythonhosted.org/packages/19/14/cf3a6b6448849656e1e5f4e2101f3988dc6789724050096aba1bc5ccf592/opentelemetry_api-1.45.2.tar.gz"
-    sha256 "d7b0008e21e5fd61cbe7a7f34ca3b6905a78ab677d9bc395e299359c75cda6b4"
+    url "https://files.pythonhosted.org/packages/c1/6f/232335085d0f5b1fd61fcbae1099a2d433ac4d0e5ab5f8423a1a9861a8d8/opentelemetry_api-1.45.3.tar.gz"
+    sha256 "3b8b2769fffe5118a310c93639da9c02cbbcfde488866c721b0e7bc0d67a4ab5"
   end
 
   resource "prompt-toolkit" do
