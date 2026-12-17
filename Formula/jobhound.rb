@@ -3,14 +3,14 @@ class Jobhound < Formula
 
   desc "Action-based CLI for tracking a job hunt"
   homepage "https://github.com/yo61/jobhound"
-  url "https://files.pythonhosted.org/packages/b2/dc/9a44649c17c381e40d9f22bb626866d4d3ccba500fde62d75444afdee92a/jobhound-0.18.16.tar.gz"
-  sha256 "05744f105dcb82b4f8ec684cd9bd25a7b783abb40d06fc4c9f29c08d1c09ac44"
+  url "https://files.pythonhosted.org/packages/94/15/56cbfcf3569ea1034df373730bbbc287b086a12ae1853c0ed1f9b3d68858/jobhound-0.18.17.tar.gz"
+  sha256 "191f93df41db7f3a126338a4a25e0e2de13faf32693c84f497e8843c40739e7f"
   license "Apache-2.0"
 
   bottle do
-    root_url "https://github.com/yo61/homebrew-tap/releases/download/jobhound-0.18.16"
-    sha256 cellar: :any, arm64_tahoe:  "6d042161a588bab9efbf4fbe7246b527b61e682d18af160847c3f82777841e1c"
-    sha256 cellar: :any, x86_64_linux: "06b061943081377d47529fe02b7836af8da2d08be8194e38f9613d5f9a1cb5b6"
+    root_url "https://github.com/yo61/homebrew-tap/releases/download/jobhound-0.18.17"
+    sha256 cellar: :any, arm64_tahoe:  "19ffeb043807b5777d6fbbde82011a8ff98996c0267075e39699a6ff48bccdfc"
+    sha256 cellar: :any, x86_64_linux: "fc7e97cb5796e7df3541cb8671f10e417808d68ec13fc2deebd8404670c43437"
   end
 
   depends_on "rust" => :build # for xdg-base-dirs > uv_build > maturin
@@ -56,8 +56,8 @@ class Jobhound < Formula
   end
 
   resource "cyclopts" do
-    url "https://files.pythonhosted.org/packages/d7/85/8438137cc4f6f0295bbff278a950ac8683b60cf35ed6741ed7987a38fc3a/cyclopts-5.7.0.tar.gz"
-    sha256 "70ae96e386733a271f30991b4d3c92d6d682ec3914e98285851ad57fc75b22c3"
+    url "https://files.pythonhosted.org/packages/90/ea/16c926fdd5e81261b9703d536d6ac4b111fa62be074b9f0a9e89639be356/cyclopts-5.7.3.tar.gz"
+    sha256 "c0bdfca229446ebb3e1d1e14b2bb05fd804ed19f0cb897d62435e19ec5dfc0e7"
   end
 
   resource "docstring-parser" do
@@ -116,8 +116,8 @@ class Jobhound < Formula
   end
 
   resource "markdown-it-py" do
-    url "https://files.pythonhosted.org/packages/16/fc/cee2c45553c9a9bf77d8b0c391560c556d7ed756b1f0bb35eb5d48db09ea/markdown_it_py-4.3.0.tar.gz"
-    sha256 "91a58fa5b72c71a40cf7177250fd767480d7a2bb3ac426ccfb76fb90305fdaaa"
+    url "https://files.pythonhosted.org/packages/d6/42/7307c420a8571c10f5a10ecc9f5cccbb433093f4ba69e03f32efb09e05e6/markdown_it_py-4.4.0.tar.gz"
+    sha256 "fd3818d620986c906b06e15cd8d2013a55fe58c948ce1fe6f2ebf926145a0503"
   end
 
   resource "mcp" do
@@ -186,8 +186,8 @@ class Jobhound < Formula
   end
 
   resource "sse-starlette" do
-    url "https://files.pythonhosted.org/packages/fc/fe/dc5725f402fa77c758f00846eac8b4f6c0f407dcc44b2df60c8d51601a7c/sse_starlette-3.8.0.tar.gz"
-    sha256 "cc5261ce8a4bb397131ea72b41cdc23b570c5aee279b66e08ee5e2a324094b65"
+    url "https://files.pythonhosted.org/packages/e5/74/65d52700401033bd2a0f230f92d909c66e08057a8adbe910acf5ad77bce0/sse_starlette-4.0.1.tar.gz"
+    sha256 "9c17694696fc98f91a5bf2b358c9e2d6c9269e44ad452f4f8feb5c124dcc9e38"
   end
 
   resource "starlette" do
@@ -211,8 +211,8 @@ class Jobhound < Formula
   end
 
   resource "uvicorn" do
-    url "https://files.pythonhosted.org/packages/b5/ed/e5edf642fd8ce51f4695d71ce6ac8a3396bf04ddc0c58fa1e88979096117/uvicorn-0.56.0.tar.gz"
-    sha256 "060a22a20146effda0dc29a84b500504a5645f357b796f2e53c075b39c3ca440"
+    url "https://files.pythonhosted.org/packages/2c/8f/89bff6f7703a2663a234374ee3ae9ec6b99815cb4cfbec2b9f78f781b749/uvicorn-0.58.0.tar.gz"
+    sha256 "fa388b2da85283ab6fe2d656cff2c5e067c510b10db907ef71b5903deca4c62f"
   end
 
   resource "wcwidth" do
