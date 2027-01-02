@@ -3,14 +3,14 @@ class Jobhound < Formula
 
   desc "Action-based CLI for tracking a job hunt"
   homepage "https://github.com/yo61/jobhound"
-  url "https://files.pythonhosted.org/packages/94/15/56cbfcf3569ea1034df373730bbbc287b086a12ae1853c0ed1f9b3d68858/jobhound-0.18.17.tar.gz"
-  sha256 "191f93df41db7f3a126338a4a25e0e2de13faf32693c84f497e8843c40739e7f"
+  url "https://files.pythonhosted.org/packages/92/0e/158c1efde67fe06f6f0eff1ea99a747e73f0b8ce5d16704b5eddefc146c9/jobhound-0.18.18.tar.gz"
+  sha256 "7c48044bc6b43f3a421f48bce0f5176d0eaf6f5fbac34165807e7a152c8b36f6"
   license "Apache-2.0"
 
   bottle do
-    root_url "https://github.com/yo61/homebrew-tap/releases/download/jobhound-0.18.17"
-    sha256 cellar: :any, arm64_tahoe:  "19ffeb043807b5777d6fbbde82011a8ff98996c0267075e39699a6ff48bccdfc"
-    sha256 cellar: :any, x86_64_linux: "fc7e97cb5796e7df3541cb8671f10e417808d68ec13fc2deebd8404670c43437"
+    root_url "https://github.com/yo61/homebrew-tap/releases/download/jobhound-0.18.18"
+    sha256 cellar: :any, arm64_tahoe:  "ae55661d2ed55f0bc91971bf1ae470785450c368a637efb9854e41b23ebdf0a4"
+    sha256 cellar: :any, x86_64_linux: "eeb6d3f289078ddba1dacb0598dfa486a3c2e0b79f01e0ccecb64b8fea450262"
   end
 
   depends_on "rust" => :build # for xdg-base-dirs > uv_build > maturin
@@ -56,8 +56,8 @@ class Jobhound < Formula
   end
 
   resource "cyclopts" do
-    url "https://files.pythonhosted.org/packages/90/ea/16c926fdd5e81261b9703d536d6ac4b111fa62be074b9f0a9e89639be356/cyclopts-5.7.3.tar.gz"
-    sha256 "c0bdfca229446ebb3e1d1e14b2bb05fd804ed19f0cb897d62435e19ec5dfc0e7"
+    url "https://files.pythonhosted.org/packages/b0/81/e81f34bbf1d23d13166e7824a1291fb3dbcce30fd05a20fde1d2923bf65e/cyclopts-5.7.6.tar.gz"
+    sha256 "15ac2481bf797fe04f0fcd6d28fff48932586818c9e1fb80feaf31ea03950105"
   end
 
   resource "docstring-parser" do
@@ -76,8 +76,8 @@ class Jobhound < Formula
   end
 
   resource "httpcore2" do
-    url "https://files.pythonhosted.org/packages/5b/0a/1876043c01e3b70e99f7191e7ee27d7814ce78c53bbd45192fe49b4b1f1d/httpcore2-2.18.1.tar.gz"
-    sha256 "102fedc5041ea203b7776445c5a3a41566d8225b030a4bb33cd9c7486645cd5e"
+    url "https://files.pythonhosted.org/packages/b0/7d/326e14a6cefea596280dabd176cdd5c3dc81eb26e5df68105b74c6015661/httpcore2-2.18.2.tar.gz"
+    sha256 "a794e9d7aecebfa87b67cb0d1b4db07eb307ffb7775c6c95c7f9de2e7b1c791d"
   end
 
   resource "httpx" do
@@ -86,8 +86,8 @@ class Jobhound < Formula
   end
 
   resource "httpx2" do
-    url "https://files.pythonhosted.org/packages/07/34/15ac43ec1628a2528169ae86189ebdfa59bf7987e75fe3060a858f3c0902/httpx2-2.18.1.tar.gz"
-    sha256 "f88c9d269efd0b6ee4a8e646a58d2729e91deca8573c99b735de5c9623cb58d6"
+    url "https://files.pythonhosted.org/packages/87/14/df83a1a4c537d28c33ad5aaa023e3bfb8d30ba362b11786c13e3424dcf82/httpx2-2.18.2.tar.gz"
+    sha256 "2efbda213d2f2d3dc92516b7269b18f038fde2abdaaec9a57f14fa169fee22db"
   end
 
   resource "idna" do
@@ -121,13 +121,13 @@ class Jobhound < Formula
   end
 
   resource "mcp" do
-    url "https://files.pythonhosted.org/packages/9d/8d/e0d339616f4810e9051d4aba6887afab289ab1f81875fe908b606cdfd0e3/mcp-2.3.0.tar.gz"
-    sha256 "8b147a50441cf059dc88c684e0aeed3687f0aa0f39c6cde7b90330effd2b34d8"
+    url "https://files.pythonhosted.org/packages/b4/15/6cf6ac2bd3132052f1339f366a5684940083a291834ce973bd6cead7c083/mcp-2.4.1.tar.gz"
+    sha256 "9617ceb4193b1f6600c38749a71a5ec707fbc1201f8ae5bff2d951252eb5030d"
   end
 
   resource "mcp-types" do
-    url "https://files.pythonhosted.org/packages/9e/2d/7c251e34207f6c51000312fc8839111ac45cfe02023f90b44e7f1051dd8e/mcp_types-2.3.0.tar.gz"
-    sha256 "d1e46549edb35ee19a94940fcee6d1addd7e589ab7ea92dda83f5d84781fc362"
+    url "https://files.pythonhosted.org/packages/7b/c6/7826eabde68c0a74093477d0f07d81b418ceaa49812a5e19d8745c017af9/mcp_types-2.4.1.tar.gz"
+    sha256 "330e190ecf6bf41386cf101fd275545f68479887c2c44d622658d749b367295a"
   end
 
   resource "mdurl" do
@@ -136,8 +136,8 @@ class Jobhound < Formula
   end
 
   resource "opentelemetry-api" do
-    url "https://files.pythonhosted.org/packages/7d/b0/99de1d44362c8cafb4ea383f28274fd5af2c06ca538983c912e1f9a6ec67/opentelemetry_api-1.46.1.tar.gz"
-    sha256 "070965952c8c5c5fe4784b19c1a413aaa9d4f9e0651bc3cbac4aa8a74888acd9"
+    url "https://files.pythonhosted.org/packages/ce/34/4c10355ecd42186c1b6585ec1bb8515e7ea2b62aa271664feb60f723e9e1/opentelemetry_api-1.46.2.tar.gz"
+    sha256 "8d740299afccbd592fce4e3b37cb48f5f4719ed1ace5415b6e5db9654725ad16"
   end
 
   resource "prompt-toolkit" do
@@ -151,8 +151,8 @@ class Jobhound < Formula
   end
 
   resource "pygments" do
-    url "https://files.pythonhosted.org/packages/49/2e/ced460408999b33da6b31b0021b0f37d329e202d4169aeb164493778f25b/pygments-2.21.0.tar.gz"
-    sha256 "610ca751c9bc2492b38eb9a38a7fbc93edbbb2d7182edaf34e66ae493dee5c8c"
+    url "https://files.pythonhosted.org/packages/79/ed/5d12f19e8ad5e6a2ba0e1e10cdb1de6ee77a266065dc893645412aeb82bc/pygments-2.21.1.tar.gz"
+    sha256 "53c6f74de0141a082ac434e208b3f467b4698804b75b40e5e1570f331b04243d"
   end
 
   resource "pyjwt" do
@@ -161,8 +161,8 @@ class Jobhound < Formula
   end
 
   resource "python-multipart" do
-    url "https://files.pythonhosted.org/packages/7e/c0/c753d487a83d873f6946cee6cbc26cea3fe59a476ad0de99a14938a2fbd8/python_multipart-0.0.34.tar.gz"
-    sha256 "b998ae90ca6e1e363261ce2e0e230281b8af53867b757970abd69ee9edcd843a"
+    url "https://files.pythonhosted.org/packages/fa/17/7e96d50b03f937bdd5702269da3c680d4fcd483f29d7caa6a38696332743/python_multipart-0.0.37.tar.gz"
+    sha256 "fb853e2f2e160cd6139a296c638bb656ab78c5fd37ae07b73e50801b7d936808"
   end
 
   resource "questionary" do
@@ -186,13 +186,13 @@ class Jobhound < Formula
   end
 
   resource "sse-starlette" do
-    url "https://files.pythonhosted.org/packages/e5/74/65d52700401033bd2a0f230f92d909c66e08057a8adbe910acf5ad77bce0/sse_starlette-4.0.1.tar.gz"
-    sha256 "9c17694696fc98f91a5bf2b358c9e2d6c9269e44ad452f4f8feb5c124dcc9e38"
+    url "https://files.pythonhosted.org/packages/78/4b/365ff3ce41d855993c3d8df8e1f1961810464cc68716a322408f39777b92/sse_starlette-5.0.0.tar.gz"
+    sha256 "de880ef8eb8e4385ef5eac4f45a6a017096635e50a18853d4b14cbf8de205695"
   end
 
   resource "starlette" do
-    url "https://files.pythonhosted.org/packages/48/bb/3d8757f21e9a53d9035c9eb039a777047139a16bfdbedfc7a58241c3d914/starlette-1.10.0.tar.gz"
-    sha256 "b8399098d4c1e3522734f7235dc79b1fc967f96cf139c81e0fa30479e0685f9b"
+    url "https://files.pythonhosted.org/packages/91/87/250059077b15ef8892c054aa12a5cf4c7dc9e546c5d91bc07ccfb04c6e56/starlette-1.11.2.tar.gz"
+    sha256 "1b1fea89bb142be4c71d5f5570ad4f113a418c5909c5bb351a69a041a4cd89dc"
   end
 
   resource "tomli-w" do
