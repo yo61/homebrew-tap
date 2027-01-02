@@ -8,9 +8,9 @@ class Jobhound < Formula
   license "Apache-2.0"
 
   bottle do
-    root_url "https://github.com/yo61/homebrew-tap/releases/download/jobhound-0.18.18"
-    sha256 cellar: :any, arm64_tahoe:  "ae55661d2ed55f0bc91971bf1ae470785450c368a637efb9854e41b23ebdf0a4"
-    sha256 cellar: :any, x86_64_linux: "eeb6d3f289078ddba1dacb0598dfa486a3c2e0b79f01e0ccecb64b8fea450262"
+    root_url "https://github.com/yo61/homebrew-tap/releases/download/jobhound-0.18.19"
+    sha256 cellar: :any, arm64_tahoe:  "e6f166d1f9cd693dd3275969f5efe696b247a075bcceeb59b828e6ab8259d1c5"
+    sha256 cellar: :any, x86_64_linux: "d0d9f53b632dacd47a4dd976cea8a64ff62a37240830ea1c9f64ba21d9d34f34"
   end
 
   depends_on "rust" => :build # for xdg-base-dirs > uv_build > maturin
